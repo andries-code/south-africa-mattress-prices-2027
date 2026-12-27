@@ -1,0 +1,6 @@
+size,width_cm,length_cm,brands_counted,lowest_zar,lowest_brand,median_zar,highest_zar,highest_brand,median_zar_per_square_metre
+Single,91,188,8,2399,Kooi,3499,10719,Simmons,2045
+Three quarter,107,188,7,2999,Mr Mattress,3799,11759,Simmons,1889
+Double,137,188,8,3499,Mr Mattress,4399,12900,Sloom,1708
+Queen,152,188,8,3799,Kooi,4849,14500,Sloom,1697
+King,183,188,7,4899,Kooi,7999,18239,Simmons,2325
