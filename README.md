@@ -74,6 +74,8 @@ Tempur had no price for the standard sizes. Its queen extra length was R39,996.
 
 Free to use with credit and a link to https://bestmattress.co.za/mattress-price-index/
 
+Licence: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
 - Live page: https://bestmattress.co.za/mattress-price-index/
 - Mr Mattress beds: https://www.mrmattress.co.za/collections/beds-for-sale
 
